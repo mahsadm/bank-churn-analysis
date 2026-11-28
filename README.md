@@ -18,9 +18,9 @@ Kaggle – *Bank Customer Churn* (10,000 customers, 18 columns: geography, gende
 |---|---------|
 | 1 | Overall churn rate is **20.38%** (2,038 of 10,000 customers). |
 | 2 | **Germany** has a churn rate of **32.44%**, about double Spain (16.67%) and France (16.17%), even though German customers have the highest average balance. |
-| 3 | Churn rises sharply with age: roughly **45% for customers over 50**, versus under 10% for customers under 30. |
-| 4 | Customers with **3 or 4 products** churn at extremely high rates (roughly 80% to 100%). This is a small but very high-risk group. |
-| 5 | Female customers churn more (**25.07%**) than the overall average. |
+| 3 | Churn rises sharply with age: roughly **44.65% for customers over 50**, versus 7.56% for customers under 30. |
+| 4 | Customers with **3 or 4 products** churn at extremely high rates,This is a small but very high-risk group. |
+| 5 | Female customers churn more (**25.07%**) than male customers (**16.46%**). |
 
 ## Recommendations
 - Investigate the German market (pricing, service quality, competition).
